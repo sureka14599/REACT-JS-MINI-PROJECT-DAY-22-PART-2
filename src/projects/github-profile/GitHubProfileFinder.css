@@ -1,0 +1,72 @@
+.gh-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.gh-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.gh-status {
+  font-size: 0.9rem;
+}
+
+.gh-status-loading {
+  color: #a5b4fc;
+}
+
+.gh-status-error {
+  color: #fb7185;
+}
+
+.gh-profile {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, #111827, #020617);
+  border: 1px solid #334155;
+  max-width: 320px;
+}
+
+.gh-header {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.gh-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  border: 2px solid #38bdf8;
+}
+
+.gh-link {
+  font-size: 0.9rem;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.gh-link:hover {
+  text-decoration: underline;
+}
+
+.gh-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.gh-label {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.gh-value {
+  font-weight: 600;
+  color: #e5e7eb;
+  display: block;
+}
